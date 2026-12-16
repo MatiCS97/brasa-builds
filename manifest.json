@@ -1,26 +1,26 @@
 {
-  "build": 170,
-  "commit": "9f6c1f45d544",
+  "build": 172,
+  "commit": "3628807dac85",
   "engine": "4.3.stable",
   "shell": 1,
   "plataformas": {
     "android": {
-      "pck": "https://github.com/MatiCS97/brasa-builds/releases/download/b170/BRASA-android.pck",
-      "sha256": "204d2b43eb182884fa3ee2d21d7250f5bc239a8291766095691f48e5534feaaa",
-      "size": 20699120,
-      "instalador": "https://github.com/MatiCS97/brasa-builds/releases/download/b170/BRASA-Android.apk"
+      "pck": "https://github.com/MatiCS97/brasa-builds/releases/download/b172/BRASA-android.pck",
+      "sha256": "2226b4beb34c1727a12c49d48a1b09806daabf4a697c3768255cf49b4bfbcc3e",
+      "size": 20704000,
+      "instalador": "https://github.com/MatiCS97/brasa-builds/releases/download/b172/BRASA-Android.apk"
     },
     "windows": {
-      "pck": "https://github.com/MatiCS97/brasa-builds/releases/download/b170/BRASA-windows.pck",
-      "sha256": "1286fdef4602ae4049f7c63828efa7b448a24e1974b6219c5d2d42b5ddb3fe88",
-      "size": 20699120,
-      "instalador": "https://github.com/MatiCS97/brasa-builds/releases/download/b170/BRASA-Windows.zip"
+      "pck": "https://github.com/MatiCS97/brasa-builds/releases/download/b172/BRASA-windows.pck",
+      "sha256": "9c89d4acdf3d434449b6fd3351dece1b8d1132a1cbd4acda7af11e6e5519014a",
+      "size": 20704048,
+      "instalador": "https://github.com/MatiCS97/brasa-builds/releases/download/b172/BRASA-Windows.zip"
     },
     "linux": {
-      "pck": "https://github.com/MatiCS97/brasa-builds/releases/download/b170/BRASA-linux.pck",
-      "sha256": "2f7df0137b589bfe51b494a013eddf647a9886ba30d06886c658ca1319c5a077",
-      "size": 20699072,
-      "instalador": "https://github.com/MatiCS97/brasa-builds/releases/download/b170/BRASA-Linux.zip"
+      "pck": "https://github.com/MatiCS97/brasa-builds/releases/download/b172/BRASA-linux.pck",
+      "sha256": "940a88a59eea6f18123ff941939f123035c75889ea1f18469770c94edd1880f8",
+      "size": 20704048,
+      "instalador": "https://github.com/MatiCS97/brasa-builds/releases/download/b172/BRASA-Linux.zip"
     }
   }
 }

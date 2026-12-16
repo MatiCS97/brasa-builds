@@ -1,26 +1,26 @@
 {
- "build": 166,
- "commit": "153dcd3a2d49",
- "engine": "4.3.stable",
- "shell": 1,
- "plataformas": {
-  "android": {
-   "pck": "https://github.com/MatiCS97/brasa-builds/releases/download/b166/BRASA-android.pck",
-   "sha256": "2971804c22a477870031b8b1b204ca9d716828d19cd227bd7436c957bb522df4",
-   "size": 20697840,
-   "instalador": "https://github.com/MatiCS97/brasa-rpg/releases/download/jugable/BRASA-Android.apk"
-  },
-  "windows": {
-   "pck": "https://github.com/MatiCS97/brasa-builds/releases/download/b166/BRASA-windows.pck",
-   "sha256": "7c6ccd96caedf9bb84e671e1d2fc0783c8a60c05e7c98e3be7b54c7f3f02ba6a",
-   "size": 20697872,
-   "instalador": "https://github.com/MatiCS97/brasa-rpg/releases/download/jugable/BRASA-Windows.zip"
-  },
-  "linux": {
-   "pck": "https://github.com/MatiCS97/brasa-builds/releases/download/b166/BRASA-linux.pck",
-   "sha256": "53328237da601cbcfa045de165e00b1821c29fe8a1bde7990f461bbd71ed0d80",
-   "size": 20697872,
-   "instalador": "https://github.com/MatiCS97/brasa-rpg/releases/download/jugable/BRASA-Linux.zip"
+  "build": 170,
+  "commit": "9f6c1f45d544",
+  "engine": "4.3.stable",
+  "shell": 1,
+  "plataformas": {
+    "android": {
+      "pck": "https://github.com/MatiCS97/brasa-builds/releases/download/b170/BRASA-android.pck",
+      "sha256": "204d2b43eb182884fa3ee2d21d7250f5bc239a8291766095691f48e5534feaaa",
+      "size": 20699120,
+      "instalador": "https://github.com/MatiCS97/brasa-rpg/releases/download/jugable/BRASA-Android.apk"
+    },
+    "windows": {
+      "pck": "https://github.com/MatiCS97/brasa-builds/releases/download/b170/BRASA-windows.pck",
+      "sha256": "1286fdef4602ae4049f7c63828efa7b448a24e1974b6219c5d2d42b5ddb3fe88",
+      "size": 20699120,
+      "instalador": "https://github.com/MatiCS97/brasa-rpg/releases/download/jugable/BRASA-Windows.zip"
+    },
+    "linux": {
+      "pck": "https://github.com/MatiCS97/brasa-builds/releases/download/b170/BRASA-linux.pck",
+      "sha256": "2f7df0137b589bfe51b494a013eddf647a9886ba30d06886c658ca1319c5a077",
+      "size": 20699072,
+      "instalador": "https://github.com/MatiCS97/brasa-rpg/releases/download/jugable/BRASA-Linux.zip"
+    }
   }
- }
 }

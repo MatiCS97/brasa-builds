@@ -1,26 +1,26 @@
 {
-  "build": 174,
-  "commit": "1b4fedea047f",
-  "engine": "4.3.stable",
-  "shell": 1,
-  "plataformas": {
-    "android": {
-      "pck": "https://github.com/MatiCS97/brasa-builds/releases/download/b174/BRASA-android.pck",
-      "sha256": "87227c110b0fd8c5839524de05bb5370ae44e580ae70ef235f28b160cb43c9b1",
-      "size": 20704320,
-      "instalador": "https://github.com/MatiCS97/brasa-builds/releases/download/b174/BRASA-Android.apk"
-    },
-    "windows": {
-      "pck": "https://github.com/MatiCS97/brasa-builds/releases/download/b174/BRASA-windows.pck",
-      "sha256": "b154f8df27ac54854b4747466612b1d49d9107b0b31a222fac7c5db16245492d",
-      "size": 20704336,
-      "instalador": "https://github.com/MatiCS97/brasa-builds/releases/download/b174/BRASA-Windows.zip"
-    },
-    "linux": {
-      "pck": "https://github.com/MatiCS97/brasa-builds/releases/download/b174/BRASA-linux.pck",
-      "sha256": "f4268dd7e969aaf7da6a3362600826d108b5e2314f714ba70f6de736bddbb981",
-      "size": 20704320,
-      "instalador": "https://github.com/MatiCS97/brasa-builds/releases/download/b174/BRASA-Linux.zip"
-    }
+ "build": 177,
+ "commit": "83ec6bf47d1e",
+ "engine": "4.3.stable",
+ "shell": 1,
+ "plataformas": {
+  "android": {
+   "pck": "https://github.com/MatiCS97/brasa-builds/releases/download/b177/BRASA-android.pck",
+   "sha256": "d1621acec74787a2a838b59ac2d82d3d48d45c6ed1d43b6b033ed3b43e919d14",
+   "size": 20744400,
+   "instalador": "https://github.com/MatiCS97/brasa-builds/releases/download/b177/BRASA-Android.apk"
+  },
+  "windows": {
+   "pck": "https://github.com/MatiCS97/brasa-builds/releases/download/b177/BRASA-windows.pck",
+   "sha256": "62d0e18eb15950e1e2362b033387d7928bd6936e1584ddb9b9f2150645be0e61",
+   "size": 20744352,
+   "instalador": "https://github.com/MatiCS97/brasa-builds/releases/download/b177/BRASA-Windows.zip"
+  },
+  "linux": {
+   "pck": "https://github.com/MatiCS97/brasa-builds/releases/download/b177/BRASA-linux.pck",
+   "sha256": "69b939821b28d557de9cdfcb8613c7870582f4e36b8af8cc2543d295dd44a9db",
+   "size": 20744368,
+   "instalador": "https://github.com/MatiCS97/brasa-builds/releases/download/b177/BRASA-Linux.zip"
   }
+ }
 }

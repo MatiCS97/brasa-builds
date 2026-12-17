@@ -1,26 +1,26 @@
 {
- "build": 190,
- "commit": "cf33881f4651",
+ "build": 192,
+ "commit": "d9b8257ccdd0",
  "engine": "4.3.stable",
  "shell": 1,
  "plataformas": {
   "android": {
-   "pck": "https://github.com/MatiCS97/brasa-builds/releases/download/b190/BRASA-android.pck",
-   "sha256": "e2e4740b0c359c7d937efd0ca50877b3e435b1487a1462f1edb44910b2ce478e",
-   "size": 23412192,
-   "instalador": "https://github.com/MatiCS97/brasa-builds/releases/download/b190/BRASA-Android.apk"
+   "pck": "https://github.com/MatiCS97/brasa-builds/releases/download/b192/BRASA-android.pck",
+   "sha256": "6ecbca6c5332be4672c5d02d53748a14064ae622337756260f95484f5b1cc006",
+   "size": 23412496,
+   "instalador": "https://github.com/MatiCS97/brasa-builds/releases/download/b192/BRASA-Android.apk"
   },
   "windows": {
-   "pck": "https://github.com/MatiCS97/brasa-builds/releases/download/b190/BRASA-windows.pck",
-   "sha256": "ada3a9eed71ed7d5398d141a5c87aa976e2836427eb78512b76b836d7cb21eac",
-   "size": 23412208,
-   "instalador": "https://github.com/MatiCS97/brasa-builds/releases/download/b190/BRASA-Windows.zip"
+   "pck": "https://github.com/MatiCS97/brasa-builds/releases/download/b192/BRASA-windows.pck",
+   "sha256": "c83358da3e500215caf40977e72ffafe6eb2be66647bb399e97d9028decd3742",
+   "size": 23412528,
+   "instalador": "https://github.com/MatiCS97/brasa-builds/releases/download/b192/BRASA-Windows.zip"
   },
   "linux": {
-   "pck": "https://github.com/MatiCS97/brasa-builds/releases/download/b190/BRASA-linux.pck",
-   "sha256": "c6c29600144cd4a4cb623f5d24db621a8ca2e78a6578b1a55d3dcd95155077b9",
-   "size": 23412192,
-   "instalador": "https://github.com/MatiCS97/brasa-builds/releases/download/b190/BRASA-Linux.zip"
+   "pck": "https://github.com/MatiCS97/brasa-builds/releases/download/b192/BRASA-linux.pck",
+   "sha256": "90e9af73f4c4ee118516b163de6ca86fa07853db32f9424676bbcf2108eefb1e",
+   "size": 23412544,
+   "instalador": "https://github.com/MatiCS97/brasa-builds/releases/download/b192/BRASA-Linux.zip"
   }
  }
 }

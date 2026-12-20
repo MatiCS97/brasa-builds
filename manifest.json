@@ -1,26 +1,26 @@
 {
- "build": 275,
- "commit": "c2c2b25",
+ "build": 277,
+ "commit": "36a1b41",
  "engine": "4.3.stable",
  "shell": 1,
  "apk": 2,
  "plataformas": {
   "android": {
-   "pck": "https://raw.githubusercontent.com/MatiCS97/brasa-builds/main/parches/b275/BRASA-android.pck",
-   "sha256": "88860d5d7aef2ccd445d837c8a7326768b170fcb14a7690544cc1c2c6a081ef2",
-   "size": 88411648,
+   "pck": "https://raw.githubusercontent.com/MatiCS97/brasa-builds/main/parches/b277/BRASA-android.pck",
+   "sha256": "652aeb65b50c47aabc128a02b3f232934e4c23c4f670bcc5d58c366088c2b26d",
+   "size": 88411872,
    "instalador": "https://github.com/MatiCS97/brasa-rpg/releases/tag/jugable"
   },
   "windows": {
-   "pck": "https://raw.githubusercontent.com/MatiCS97/brasa-builds/main/parches/b275/BRASA-windows.pck",
-   "sha256": "d311e7f619ba7de7b4a33a9029aa68bb8fc9564d882c9b937fe0c447f50eff84",
-   "size": 88411616,
+   "pck": "https://raw.githubusercontent.com/MatiCS97/brasa-builds/main/parches/b277/BRASA-windows.pck",
+   "sha256": "cc9ee78027446b5de0c1b283ccc9e9ed0f093c9746f1d78b2e30900ec1da15f9",
+   "size": 88411840,
    "instalador": "https://github.com/MatiCS97/brasa-rpg/releases/tag/jugable"
   },
   "linux": {
-   "pck": "https://raw.githubusercontent.com/MatiCS97/brasa-builds/main/parches/b275/BRASA-linux.pck",
-   "sha256": "827add80e4f9e12d80ef494a29c760521febd012211f105c503e681f0985fc64",
-   "size": 88411568,
+   "pck": "https://raw.githubusercontent.com/MatiCS97/brasa-builds/main/parches/b277/BRASA-linux.pck",
+   "sha256": "f0fe9f56dfe412dc8bdf5d73cc1c5682082509c2b1dada156d1a9bc703d6bbeb",
+   "size": 88411824,
    "instalador": "https://github.com/MatiCS97/brasa-rpg/releases/tag/jugable"
   }
  }

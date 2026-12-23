@@ -1,27 +1,27 @@
 {
-  "build": 293,
-  "commit": "c8edcce9288f",
-  "engine": "4.3.stable",
-  "shell": 1,
-  "apk": 2,
-  "plataformas": {
-    "android": {
-      "pck": "https://raw.githubusercontent.com/MatiCS97/brasa-builds/main/parches/b293/BRASA-android.pck",
-      "sha256": "072a48345ba89ec22fa2c0ea56b42e7ee56e6ab94bbff2f6fbc82e890ff5531d",
-      "size": 83719872,
-      "instalador": "https://github.com/MatiCS97/brasa-rpg/releases/tag/jugable"
-    },
-    "windows": {
-      "pck": "https://raw.githubusercontent.com/MatiCS97/brasa-builds/main/parches/b293/BRASA-windows.pck",
-      "sha256": "16ffcc2b33e1a5f1223af8adbca6c02e572d6c48287ef22374ee5f3204f8fde5",
-      "size": 83719888,
-      "instalador": "https://github.com/MatiCS97/brasa-rpg/releases/tag/jugable"
-    },
-    "linux": {
-      "pck": "https://raw.githubusercontent.com/MatiCS97/brasa-builds/main/parches/b293/BRASA-linux.pck",
-      "sha256": "a82928f8ae3918473579fe286d5cf1a0bb8d6e2ef0b66a711aa3f600623d4679",
-      "size": 83719776,
-      "instalador": "https://github.com/MatiCS97/brasa-rpg/releases/tag/jugable"
-    }
+ "build": 307,
+ "commit": "59a840e981ab",
+ "engine": "4.3.stable",
+ "shell": 1,
+ "apk": 2,
+ "plataformas": {
+  "android": {
+   "pck": "https://raw.githubusercontent.com/MatiCS97/brasa-builds/main/parches/b307/BRASA-android.pck",
+   "sha256": "a99d5962b9a82576fd176f29a767ff7768223ea84ac2ce46f0ce303efdb50eae",
+   "size": 84837936,
+   "instalador": "https://github.com/MatiCS97/brasa-rpg/releases/tag/jugable"
+  },
+  "windows": {
+   "pck": "https://raw.githubusercontent.com/MatiCS97/brasa-builds/main/parches/b307/BRASA-windows.pck",
+   "sha256": "e424a7dad4de8724beffe58a527568aeba798f087099c64e151274ddc1da1099",
+   "size": 84837952,
+   "instalador": "https://github.com/MatiCS97/brasa-rpg/releases/tag/jugable"
+  },
+  "linux": {
+   "pck": "https://raw.githubusercontent.com/MatiCS97/brasa-builds/main/parches/b307/BRASA-linux.pck",
+   "sha256": "7d2695cd517bed991f1e8471de56c7445e2a543ef86538e55ae04a0158e5cc04",
+   "size": 84837952,
+   "instalador": "https://github.com/MatiCS97/brasa-rpg/releases/tag/jugable"
   }
+ }
 }
